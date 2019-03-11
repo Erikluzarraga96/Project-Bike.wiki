@@ -24,50 +24,51 @@ La velocidad del sonido en el aire (a una temperatura de 20 °C) es de 343 m/s. 
 
 ![HC-SR04](https://www.makerfabs.com/image/cache/makerfabs/HC-SR04%20Ultrasonic%20Range%20Measurement%20Module/HC-SR04%20Ultrasonic%20Range%20Measurement%20Module_2-1000x750.jpg)
 
-## Características del HC-SR04 Sensor de distancia ultrasónico:
-
--Alimentación de 5 volts
--Interfaz sencilla: Solamente 4 hilos Vcc, Trigger, Echo, GND
--Rango de medición:2 cm a 400 cm
--Corriente de alimentación: 15 mA
--Frecuencia del pulso: 40 Khz
--Apertura del pulso ultrasónico: 15º
--Señal de disparo: 10uS
--Dimensiones del módulo: 45x20x15 mm.
+## Características del HC-SR04 Sensor de distancia ultrasónico:<br/>
+-Alimentación de 5 volts<br/>
+-Interfaz sencilla: Solamente 4 hilos Vcc, Trigger, Echo, GND<br/>
+-Rango de medición:2 cm a 400 cm<br/>
+-Corriente de alimentación: 15 mA<br/>
+-Frecuencia del pulso: 40 Khz<br/>
+-Apertura del pulso ultrasónico: 15º<br/>
+-Señal de disparo: 10uS<br/>
+-Dimensiones del módulo: 45x20x15 mm.<br/>
 
 ## Características técnicas:
 Los módulos incluyen transmisores ultrasónicos, el receptor y el circuito de control.
 ## Número de pines:
 
-o   VCC: Alimentación +5V (4.5V min – 5.5V max)
-o   TRIG: Trigger entrada (input) del sensor (TTL)
-o   ECHO: Echo salida (output) del Sensor (TTL)
-o   GND
--Corriente de reposo: < 2mA
--Corriente de trabajo: 15mA
--Ángulo de medición: 30º
--Ángulo de medición efectivo: < 15º
--Detección de 2cm a 400cm o 1" a 13 pies (Sirve a más de 4m, pero el fabricante no garantiza una buena medición).
--“Resolución” La precisión puede variar entre los 3mm o 0.3cm.
--Dimensiones: 45mm x 20mm x 15mm
--Frecuencia de trabajo: 40KHz
+o   VCC: Alimentación +5V (4.5V min – 5.5V max)<br/>
+o   TRIG: Trigger entrada (input) del sensor (TTL)<br/>
+o   ECHO: Echo salida (output) del Sensor (TTL)<br/>
+o   GND<br/>
+-Corriente de reposo: < 2mA<br/>
+-Corriente de trabajo: 15mA<br/>
+-Ángulo de medición: 30º<br/>
+-Ángulo de medición efectivo: < 15º<br/>
+-Detección de 2cm a 400cm o 1" a 13 pies (Sirve a más de 4m, pero el fabricante no garantiza una buena medición).<br/>
+-“Resolución” La precisión puede variar entre los 3mm o 0.3cm.<br/>
+-Dimensiones: 45mm x 20mm x 15mm<br/>
+-Frecuencia de trabajo: 40KHz<br/>
 
 ![Timing Char](http://panamahitek.com/wp-content/uploads/2014/06/sensor_timing_chart.png)
+
 ## Funcionamiento:
 
--Enviar un Pulso "1" de al menos de 10uS por el Pin Trigger (Disparador).
--El sensor enviará 8 Pulsos de 40KHz (Ultrasonido) y coloca su salida Echo a alto (seteo), se debe detectar este evento e iniciar un conteo de tiempo.
--La salida Echo se mantendrá en alto hasta recibir el eco reflejado por el obstáculo a lo cual el sensor pondrá su pin Echo a bajo, es decir, terminar de contar el tiempo.
--Se recomienda dar un tiempo de aproximadamente 50ms de espera después de terminar la cuenta.
--La distancia es proporcional a la duración del pulso y puedes calcularla con las siguiente formula (Utilizando la velocidad del sonido = 340m/s):
--Distancia en cm (centímetros) = Tiempo medido en us x 0.017
+-Enviar un Pulso "1" de al menos de 10uS por el Pin Trigger (Disparador).<br/>
+-El sensor enviará 8 Pulsos de 40KHz (Ultrasonido) y coloca su salida Echo a alto (seteo), se debe detectar este evento e iniciar un conteo de tiempo.<br/>
+-La salida Echo se mantendrá en alto hasta recibir el eco reflejado por el obstáculo a lo cual el sensor pondrá su pin Echo a bajo, es decir, terminar de contar el tiempo.<br/>
+-Se recomienda dar un tiempo de aproximadamente 50ms de espera después de terminar la cuenta.<br/>
+-La distancia es proporcional a la duración del pulso y puedes calcularla con las siguiente formula (Utilizando la velocidad del sonido = 340m/s)<br/>
+-Distancia en cm (centímetros) = Tiempo medido en us x 0.017<br/>
 
 ## Advertencias:
 
--Tener en cuenta, que la distancia que recorre la onda es dos veces (x2) la distancia del objeto, al usar: “distancia recorrida = velocidad x tiempo transcurrido”
--Conecte el pin GND primero antes de suministrar alimentación a VCC.
--Por favor, asegúrese de que la superficie del objeto a detectar debe tener al menos 0,5m para un mejor rendimiento.
+-Tener en cuenta, que la distancia que recorre la onda es dos veces (x2) la distancia del objeto, al usar: “distancia recorrida = velocidad x tiempo transcurrido”<br/>
+-Conecte el pin GND primero antes de suministrar alimentación a VCC.<br/>
+-Por favor, asegúrese de que la superficie del objeto a detectar debe tener al menos 0,5m para un mejor rendimiento.<br/>
 ## 3.2.Sensor LDR
+
 ![LDR](https://ingenieriaelectronica.org/wp-content/uploads/Componentes-de-una-Fotorresistencia.jpg)
 
 La fotorrestencia es un componente electrónico muy utilizado y visto en la materia de optoelectrónica, este pequeño componente posee una resistencia interna variable la cual aumenta o disminuye dependiendo de la luz que este incidiendo en el.
@@ -77,6 +78,7 @@ La resistencia de un fotoresistor disminuye si hay un aumento en la intensidad d
 Se utilizan las siglas LDR para así nombrar a las fotorresistencias convencionales, estas siglas significan: light-dependent resistor (Resistencia dependiente de la luz).
 
 ![Simbologia](https://ingenieriaelectronica.org/wp-content/uploads/Simbologia-del-LDR-o-Fotorresistencia.png)
+
 ## Caracteristicas y funcionamiento de las fotorresistencias
 
 Los fotorresistores basan su funcionamiento en el conocido efecto fotoeléctrico, este efecto nos dice que los fotónes que componen la luz chocan contra los electrones de un metal, de esta forma arrancan o desplazan sus átomos, en este proceso los electrones del metal están en constante movimiento y esto da paso a una corriente eléctrica.
@@ -101,16 +103,16 @@ Aquí puede entrar cualquier fotorresitor ya que su funcionamiento no depende de
 
 ## Características:
 
-Resistencia (con luz) : ~1k Ohm
-Resistencia (oscuridad): ~10k Ohm
-Vmax : 150V
-Disipación: 100mW max
+Resistencia (con luz) : ~1k Ohm<br/>
+Resistencia (oscuridad): ~10k Ohm<br/>
+Vmax : 150V<br/>
+Disipación: 100mW max<br/>
 
 ## Dimensiones:
 
-Dimensiones del sensor: 2 x 4 x 5mm
-Separación entre pines: 4mm
-Largo de patillas: 31mm
+Dimensiones del sensor: 2 x 4 x 5mm<br/>
+Separación entre pines: 4mm<br/>
+Largo de patillas: 31mm<br/>
 
 ## 3.3.Buzzer
 Zumbador es un transductor electroacústico que produce un sonido o zumbido continuo o intermitente de un mismo tono (generalmente agudo). Sirve como mecanismo de señalización o aviso y se utiliza en múltiples sistemas, como en automóviles o en electrodomésticos, incluidos los despertadores.
@@ -127,16 +129,16 @@ Los buzzer activos, en ocasiones denominados zumbadores, son dispositivos que ge
 
 ## Características:
 
-Peso:	4 g
+Peso:	4 g<br/>
 Color:	negro
-Temperatura de trabajo:	-20 +70ºC
-Tensión de trabajo:	3-24 VDC
-Tensión nominal:	12 VDC
-Frecuencia de resonancia:	3'5 kHz
-Corriente máxima:	10 mA
-Nivel sonoro:	85 dB a 30 cm
-Material cuerpo:	ABS
-Tipo sonido:	continuo
+Temperatura de trabajo:	-20 +70ºC<br/>
+Tensión de trabajo:	3-24 VDC<br/>
+Tensión nominal:	12 VDC<br/>
+Frecuencia de resonancia:	3'5 kHz<br/>
+Corriente máxima:	10 mA<br/>
+Nivel sonoro:	85 dB a 30 cm<br/>
+Material cuerpo:	ABS<br/>
+Tipo sonido:	continuo<br/>
 
 ## 3.4.Arduino Nano
 
@@ -365,22 +367,22 @@ digitalWrite(6, HIGH);//Buzzer encendido
       }       
 ```
 ## 5.PRESUPUESTO
-Producto	Cantidad	Precio(€)	Total
-Sensor HC-SR04	1	0,60€	0,60€
-Sensor LDR	1	1,05€	1,05€
-Foco Led	1	3,10€	3,10€
-Intermitentes	2	2,55€	5,10€
-Arduino Nano	1	2,35€	2,35€
-Placa PCB	1	1,85€	1,85€
-Buzzer	1	0,80€	0,80€
-Integrado 555	1	0,40€	0,40€
-Resistencia 10K	1	0,05€	0,05€
-Resistencia 1K	3	0,05€	0,15€
-Condensador 100uf-25V	1	0,10€	0,10€
-Pines Rectos	10	0,10€	0,10€
-Lipo Alimentacion	1	10,00€	10,00€
-			TOTAL
-			25,65€
+Producto	Cantidad	Precio(€)	Total<br/>
+Sensor HC-SR04	1	0,60€	0,60€<br/>
+Sensor LDR	1	1,05€	1,05€<br/>
+Foco Led	1	3,10€	3,10€<br/>
+Intermitentes	2	2,55€	5,10€<br/>
+Arduino Nano	1	2,35€	2,35€<br/>
+Placa PCB	1	1,85€	1,85€<br/>
+Buzzer	1	0,80€	0,80€<br/>
+Integrado 555	1	0,40€	0,40€<br/>
+Resistencia 10K	1	0,05€	0,05€<br/>
+Resistencia 1K	3	0,05€	0,15€<br/>
+Condensador 100uf-25V	1	0,10€	0,10€<br/>
+Pines Rectos	10	0,10€	0,10€<br/>
+Lipo Alimentacion	1	10,00€	10,00€<br/>
+			TOTAL<br/>
+			25,65€<br/>
 
 ## 6.CONCLUSIONES
 Me parece que es un protipo muy interesante que no hemos podido elaborar tanto como hubiera querido ya que nos a faltado tiempo para poder mejorarlo aun mas.Aun asi me parece que ha quedado bastastante eficaz y puede ser muy intersante su utilizacion en un futuro para las bicicletas.Es proiecto me ha parecido interesante y muy aprobechable para mejorar tanto tu porgramacion en arduino como en funcion a la utilizacion de las diferentes librerias de arduino.Tambien hemos tenido que jugar con el consumo porque el arduino no puede alimentar tantos sensores a la vez.El tema de proteus de crear y mejorar las placas PCB para poder hacer una placa eficaz y bonita.Y sobre todo la utilizacion en diferentes ambitos de materias y sensores que no habiamos usado o que se podian usar en de diferentes maneras.
