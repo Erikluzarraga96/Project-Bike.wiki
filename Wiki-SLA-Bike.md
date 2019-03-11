@@ -21,6 +21,7 @@ Tienen dos transductores, básicamente, un altavoz y un micrófono.
 El funcionamiento no se ve afectado por la luz solar o el material negro como telémetros ópticos (aunque acústicamente materiales suaves como telas pueden ser difíciles de detectar).
 
 La velocidad del sonido en el aire (a una temperatura de 20 °C) es de 343 m/s. (por cada grado centígrado que sube la temperatura, la velocidad del sonido aumenta en 0,6 m/s).
+
 ![HC-SR04](https://www.makerfabs.com/image/cache/makerfabs/HC-SR04%20Ultrasonic%20Range%20Measurement%20Module/HC-SR04%20Ultrasonic%20Range%20Measurement%20Module_2-1000x750.jpg)
 
 ## Características del HC-SR04 Sensor de distancia ultrasónico:
@@ -50,6 +51,7 @@ o   GND
 -“Resolución” La precisión puede variar entre los 3mm o 0.3cm.
 -Dimensiones: 45mm x 20mm x 15mm
 -Frecuencia de trabajo: 40KHz
+
 ![Timing Char](http://panamahitek.com/wp-content/uploads/2014/06/sensor_timing_chart.png)
 ## Funcionamiento:
 
