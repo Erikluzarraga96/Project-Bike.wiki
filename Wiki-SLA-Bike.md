@@ -196,7 +196,7 @@ Pero también ese calor, no aprovechable (producto de los choques de electrones)
 Todo empezo programando en Arduino el sensor HC-SR04 en Arduino.Lo diseñamos con 3 leds una verde,uno amarillo y uno rojo.Cuando se encendieran los leds con cada led tenia que hacer un sonido diferente el Buzzer cada vez que se acercara mas el sonido seria mas agudo.Tuvimos problemas al instalarlo porque consumian demasiado los led y con los demas componentes,y el sensor HC-SR04 se quedaba sin potencia.Decidimos cambiar el programa para solo usar un led que seria el del foco que se alimenta desde el PIN D11(OUTPUT) del arduino nano que es PWM para poder variar la tension del led.Despues programamos las salidas del sensor HC-SR04 a VCC 5v,TRIGER PIN D10(OUTPUT),ECHO PIN D9(INPUT) y GND al PIN GND.Por ultimo instalamos el buzzer en el programa dandoles el PIN 6(OUTPUT) que es PWM y el otro PIN del Buzzer al GND.Usamos el puerto serial para visualizar la distancia que emite el HC-SR04 en cada momento.
 ## Esquemas Montaje:
 
-![Esquema](https://ibb.co/0tPMFtz)
+![Esquema](https://github.com/Erikluzarraga96/Project-Bike/blob/master/Led%2BZumbador%20Montaje.png)
 
 ## Programacion Arduino:
 > Programa Buzzer Alarma + Led Rojo
@@ -239,7 +239,7 @@ delay(500);
 Tras conseguir poner la parte de sensor de acercamiento en funcionamiento nos pusimos con la parte del foco que consistia en la luminosidad que tenia que dar el foco Led según la luz que haya en ese momento.Si es de noche el foco alumbrara al maximo para una buena visualizacion y si es de dia el foco iluminara de forma acorde para evitar cegamiento al coche de atrás.Pogramamos el programa para que oscilara la luz entre 0 que seria ninguna luz y diera el maximo de su potencia y 1000 que seria con una luz resplandeciente que daria su minino ya que la potencia maxima a la que trabaja el ldr es de 0 a 1025.Le dimos el PIN D11(OUTPUT) para el foco led que es PWM y el otro PIN a GND.Utilizamos una resistencia de 10K para la variacion de potencia al led desde el LDR y usamos un puerto serial para visualizar el valor que esta dando el LDR en cada momento.
 ## Esquema Montaje:
 
-![Esquema](foto.pnj)
+![Esquema](https://github.com/Erikluzarraga96/Project-Bike/blob/master/LDR%20control%20luminosidad.PNG)
 
 ## Programacion arduino:
 >Arduino Sensor LDR + Led
@@ -289,19 +289,23 @@ Tras conseguir poner la parte de sensor de acercamiento en funcionamiento nos pu
 Tras conseguir que todo funcionara correctamente probamos todo en la Protoboard antes de ponernos con la PCB.Tras comprobar que todo estaba correcto nos pusimos con la PCB.Montamos todo en proteus y despues creamos la PCB.
 ## Proteus PCB:
 
-![Proteus PCB](foto.pnj)
-![Proteus PCB](foto.pnj)
+![Proteus PCB](https://github.com/Erikluzarraga96/Project-Bike/blob/master/Proteus%20SLA%20Bike/Captura5.PNG)
+
+![Proteus PCB](https://github.com/Erikluzarraga96/Project-Bike/blob/master/Proteus%20SLA%20Bike/Captura9.PNG)
 
 ## Paso 4
 
 Decidimos montar los intermitenes pero no podiamos montarlos controlados por Arduino porque nos limitaba por el consumos asique decidimos montarlo con un integrado 555 que funciona como controlador de de potencia y hace la funcion de intermitente en los leds.
 ## Esquema Montaje:
 
-![Proteus PCB](foto.pnj)
+![Proteus PCB](https://github.com/Erikluzarraga96/Project-Bike/blob/master/Intermitente.PNG)
 
 ## Esquema Proteus:
 
-![Proteus PCB](foto.pnj)
+![Proteus PCB](https://github.com/Erikluzarraga96/Project-Bike/blob/master/Proteus%20SLA%20Bike/Captura22.PNG)
+
+![Proteus PCB](https://github.com/Erikluzarraga96/Project-Bike/blob/master/Proteus%20SLA%20Bike/Captura333.PNG)
+
 ## Paso 5
 Por ultimo juntaremos los 2 programas para hacer un solo y asi conseguir nuestro Foco Led de bici con sensor de acercamiento y de luminosidad.
 ## Programa Arduino Completo:
